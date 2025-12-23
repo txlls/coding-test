@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://${S2_DB_HOST:}:${S2_DB_PORT:}/${S2_DB_DATABASE:}?useUnicode=true&characterEncoding=UTF-8&useSSL=false&allowMultiQueries=true&allowPublicKeyRetrieval=true
+    username: ${S2_DB_USER:root}
+    password: ${S2_DB_PASSWORD:root}
